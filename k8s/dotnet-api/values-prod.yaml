@@ -1,0 +1,18 @@
+replicaCount: 3
+
+environmentName: "prod"
+
+image:
+  repository: dotnet-api
+  tag: "v2"
+
+ingress:
+  enabled: true
+  hosts:
+    - host: api.example.com
+      path: /
+
+tls:
+  - secretName: api-prod-tls
+    hosts:
+      - api.example.com

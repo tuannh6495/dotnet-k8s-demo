@@ -1,0 +1,20 @@
+replicaCount: 1
+
+image:
+  repository: dotnet-api
+  tag: "v1"
+  pullPolicy: Never
+
+service:
+  type: ClusterIP
+  port: 80
+
+environmentName: "local"
+
+ingress:
+  enabled: false
+  className: nginx
+  hosts:
+    - host: api.local
+      path: /
+  tls: []

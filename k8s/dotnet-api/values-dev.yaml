@@ -1,0 +1,13 @@
+replicaCount: 1
+
+environmentName: "dev"
+
+image:
+  repository: dotnet-api
+  tag: "v2"
+
+ingress:
+  enabled: true
+  hosts:
+    - host: api-dev.example.com
+      path: /
